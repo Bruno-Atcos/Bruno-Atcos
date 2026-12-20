@@ -22,7 +22,7 @@ Arquiteturas de automação empresarial, workflows com n8n e JavaScript, integra
 ### Vitrine Móveis — Automação comercial e atendimento com IA
 Arquitetura de atendimento comercial via WhatsApp integrando WhatsApp Business API, Z-API, n8n, Supabase e PostgreSQL: fluxos de atendimento, distribuição entre múltiplos vendedores, busca de produtos e clientes (textual e vetorial), filas de processamento e planejamento de escalabilidade para alto volume de mensagens.
 
-### RC Armazenamentos — Processos e inteligência operacional em logística
+### Logística e armazenagem — Processos e inteligência operacional
 Mapeamento dos processos de recebimento, armazenagem, separação e reposição, identificação de controles manuais e oportunidades de integração com o WMS e de indicadores operacionais.
 
 ### Microsoft 365 — Tecnologia corporativa
