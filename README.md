@@ -35,6 +35,14 @@ Suporte ao ambiente SharePoint e a demandas de produtividade empresarial, com id
 **Dados e infraestrutura:** Supabase · PostgreSQL · SQL · pg_trgm · busca vetorial/HNSW · Railway · AWS (conceitos)  
 **Ecossistemas:** Microsoft 365 · SharePoint · Microsoft Graph · Google Workspace · WhatsApp Business API · Z-API · WAHA
 
+## Certificações e formação em andamento
+
+**Bootcamp DIO + Bradesco — Agentes de IA do Zero à Prática** (em andamento, dez/2026):
+- Técnicas de Engenharia de Prompt (2h)
+- Aplicações Práticas de LLMs (1h)
+- Projetando o Prompt de um Agente de Atendimento ao Cliente (1h)
+- Módulo: Instruindo Agentes — Engenharia de Prompt e Modelos de Linguagem (5h)
+
 ## Foco atual
 
 Evoluir arquiteturas de automação com IA que conectem atendimento, dados empresariais e operação — e publicar aqui projetos e aprendizados dessa jornada.
